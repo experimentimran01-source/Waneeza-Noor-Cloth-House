@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Logo from "./Logo";
-import { SHOP } from "@/lib/shop";
+import { SHOP } from "../lib/shop";
 
 export default function Footer() {
   return (
