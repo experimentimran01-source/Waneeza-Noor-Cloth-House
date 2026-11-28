@@ -1,6 +1,6 @@
 "use client";
 import { useCart } from "./CartProvider";
-import { formatPKR } from "@/lib/shop";
+import { formatPKR } from "@/shop";
 
 export type P = {
   id: number;
