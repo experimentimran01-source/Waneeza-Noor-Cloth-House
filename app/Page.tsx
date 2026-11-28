@@ -1,10 +1,12 @@
 import Link from "next/link";
-import { db } from "@/db";
-import { products, categories, testimonials } from "@/db/schema";
-import { desc, eq } from "drizzle-orm";
-import ProductCard from "@/components/ProductCard";
-import HomeTestimonials from "@/components/HomeTestimonials";
-import { SHOP, formatPKR } from "@/shop";
+import Link from 'next/link';
+import { db } from '../db';
+import { products, categories, testimonials } from '../db/schema';
+import { desc, eq } from 'drizzle-orm';
+import ProductCard from '../components/ProductCard';
+import HomeTestimonials from '../components/HomeTestimonials';
+import { SHOP, formatPKR } from '../shop';
+
 
 export const dynamic = "force-dynamic";
 
