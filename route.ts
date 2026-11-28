@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { db } from "@/db";
 import { testimonials } from "@/db/schema";
 import { desc, eq } from "drizzle-orm";
-import { isAdmin } from "@/lib/admin";
+import { isAdmin } from "@/admin";
 
 export async function GET(req: Request) {
   const { searchParams } = new URL(req.url);
