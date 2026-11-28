@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 import { useCart } from "./CartProvider";
-import { formatPKR } from "@/lib/shop";
+import { formatPKR } from "../lib/shop";
 
 export default function CartDrawer() {
   const { items, open, setOpen, setQty, remove, total, clear } = useCart();
